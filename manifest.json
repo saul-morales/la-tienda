@@ -1,0 +1,17 @@
+{
+  "name": "Mi Tiendita - Abarrotes",
+  "short_name": "Tiendita",
+  "description": "Sistema de gestión para pequeña tienda de abarrotes",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f5f0",
+  "theme_color": "#8d8d8d",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3737/3737372.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
